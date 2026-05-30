@@ -1,0 +1,123 @@
+/* =========================================================
+   RUZHENA PHOTOGRAPHY — Foundations
+   Minimalist, noble. Warm-neutral palette, editorial type.
+   ========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap");
+
+:root {
+  /* Brand color */
+  --brand-gold:        #B8914E;
+  --brand-gold-hover:  #9A7736;
+  --brand-gold-soft:   #E2CFA4;
+  --brand-gold-mist:   #F4EDDC;
+
+  --brand-taupe:        var(--brand-gold);
+  --brand-taupe-hover:  var(--brand-gold-hover);
+  --brand-taupe-soft:   var(--brand-gold-soft);
+  --brand-taupe-mist:   var(--brand-gold-mist);
+
+  /* Neutrals */
+  --ink:        #1A1A1A;
+  --ink-soft:   #4A4A4A;
+  --ink-mute:   #8A8580;
+  --line:       #E8E3DD;
+  --paper:      #FBF9F6;
+  --paper-pure: #FFFFFF;
+  --paper-dim:  #F5F1EC;
+
+  /* Semantic tokens */
+  --fg-1: var(--ink);
+  --fg-2: var(--ink-soft);
+  --fg-3: var(--ink-mute);
+  --fg-inv: var(--paper-pure);
+
+  --bg-1: var(--paper);
+  --bg-2: var(--paper-pure);
+  --bg-3: var(--paper-dim);
+  --bg-accent: var(--brand-taupe);
+  --bg-accent-soft: var(--brand-taupe-mist);
+
+  --stroke-1: var(--line);
+  --stroke-2: #D6CFC6;
+
+  /* Type families */
+  --font-display: "Jost", "Inter", system-ui, sans-serif;
+  --font-script:  var(--font-display);
+  --font-serif:   "Cormorant Garamond", "Cormorant", Georgia, serif;
+  --font-sans:    "Montserrat", "Josefin Sans", system-ui, sans-serif;
+
+  /* Type scale */
+  --fs-hero:   clamp(48px, 7vw, 96px);
+  --fs-d1:     clamp(40px, 5vw, 64px);
+  --fs-d2:     clamp(32px, 4vw, 48px);
+  --fs-h1:     32px;
+  --fs-h2:     24px;
+  --fs-h3:     20px;
+  --fs-body:   17px;
+  --fs-body-s: 15px;
+  --fs-caption:13px;
+  --fs-overline:11px;
+
+  /* Tracking */
+  --track-wide:    0.22em;
+  --track-med:     0.12em;
+  --track-tight:  -0.01em;
+
+  /* Line height */
+  --lh-tight: 1.15;
+  --lh-snug:  1.35;
+  --lh-body:  1.65;
+  --lh-loose: 1.8;
+
+  /* Spacing */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  12px;
+  --sp-4:  16px;
+  --sp-5:  24px;
+  --sp-6:  32px;
+  --sp-7:  48px;
+  --sp-8:  64px;
+  --sp-9:  96px;
+  --sp-10: 128px;
+  --sp-11: 160px;
+
+  /* Radii */
+  --r-none: 0;
+  --r-xs:   2px;
+  --r-sm:   4px;
+  --r-md:   8px;
+  --r-full: 999px;
+
+  /* Shadows */
+  --shadow-1: 0 1px 2px rgba(26, 26, 26, 0.04);
+  --shadow-2: 0 8px 24px rgba(26, 26, 26, 0.06);
+  --shadow-3: 0 24px 60px rgba(26, 26, 26, 0.10);
+
+  /* Motion */
+  --ease-out:   cubic-bezier(.22, .61, .36, 1);
+  --ease-soft:  cubic-bezier(.4, 0, .2, 1);
+  --dur-fast:   160ms;
+  --dur-med:    320ms;
+  --dur-slow:   600ms;
+
+  /* Cursor tweaks (overridable) */
+  --glow-strength:      14px;
+  --glow-opacity:       0.95;
+  --hover-dur:          220ms;
+  --cursor-color:       #B8914E;
+  --cursor-color-hover: #F1D896;
+  --ring-inset:         -14px;
+  --ring-grow:          8px;
+}
+
+html, body {
+  background: var(--bg-1);
+  color: var(--fg-1);
+  font-family: var(--font-serif);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
