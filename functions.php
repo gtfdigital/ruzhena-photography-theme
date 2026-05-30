@@ -24,8 +24,9 @@ add_action('wp_enqueue_scripts', function (): void {
     wp_enqueue_style('ruzhena-foundations', $uri . '/assets/css/foundations.css', [], $v);
 
     if (is_front_page()) {
-        wp_enqueue_style('ruzhena-hero', $uri . '/assets/css/hero.css', ['ruzhena-foundations'], $v);
-        wp_enqueue_script('ruzhena-hero', $uri . '/assets/js/hero.js', [], $v, true);
+        wp_enqueue_style('ruzhena-hero',     $uri . '/assets/css/hero.css',     ['ruzhena-foundations'], $v);
+        wp_enqueue_style('ruzhena-sections', $uri . '/assets/css/sections.css', ['ruzhena-hero'],        $v);
+        wp_enqueue_script('ruzhena-homepage', $uri . '/assets/js/homepage.js', [], $v, true);
     }
 });
 
