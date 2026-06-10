@@ -5,17 +5,14 @@
 html, body {
   margin: 0;
   padding: 0;
-  height: 100%;
   width: 100%;
   background: #000;
-  overflow: hidden;
 }
 
 /* ---- Hero container ---- */
 .hero {
-  position: fixed;
-  inset: 0;
-  width: 100vw;
+  position: relative;
+  width: 100%;
   height: 100vh;
   overflow: hidden;
   perspective: 1600px;
@@ -265,6 +262,11 @@ html, body {
   inset: calc(-14px - var(--ring-grow));
   border-color: rgba(241, 216, 150, 0.85);
 }
+
+/* Cursor on cream/light sections */
+.dot.on-light { background: var(--brand-gold-deep); mix-blend-mode: normal; }
+.dot.on-light::after { border-color: rgba(138, 106, 54, 0.55); }
+.dot.on-light.is-hover::after { border-color: rgba(138, 106, 54, 0.9); }
 
 /* ---- Scroll hint ---- */
 .scroll {

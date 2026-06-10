@@ -8,8 +8,9 @@
 :root {
   /* Brand color */
   --brand-gold:        #B8914E;
-  --brand-gold-hover:  #9A7736;
-  --brand-gold-soft:   #E2CFA4;
+  --brand-gold-hover:  #c9a05a;
+  --brand-gold-soft:   #d9b87a;
+  --brand-gold-deep:   #8a6a36;
   --brand-gold-mist:   #F4EDDC;
 
   --brand-taupe:        var(--brand-gold);
@@ -25,6 +26,24 @@
   --paper:      #FBF9F6;
   --paper-pure: #FFFFFF;
   --paper-dim:  #F5F1EC;
+
+  /* Dark sections */
+  --ink-900:  #060606;
+  --ink-800:  #0a0a0a;
+  --ink-700:  #141414;
+  --ink-600:  #1c1c1c;
+  --ink-line: rgba(255,255,255,0.10);
+  --ink-text: rgba(255,255,255,0.78);
+
+  /* Cream sections */
+  --cream-100:  #faf5ec;
+  --cream-200:  #f4ede3;
+  --cream-300:  #ebe2d3;
+  --cream-400:  #ddd1bc;
+  --cream-line: rgba(28, 22, 14, 0.12);
+  --cream-text: #2a241c;
+  --cream-body: #5a4f3f;
+  --cream-mute: #8a7d68;
 
   /* Semantic tokens */
   --fg-1: var(--ink);
@@ -45,7 +64,7 @@
   --font-display: "Jost", "Inter", system-ui, sans-serif;
   --font-script:  var(--font-display);
   --font-serif:   "Cormorant Garamond", "Cormorant", Georgia, serif;
-  --font-sans:    "Montserrat", "Josefin Sans", system-ui, sans-serif;
+  --font-sans:    "Jost", "Inter", system-ui, sans-serif;
 
   /* Type scale */
   --fs-hero:   clamp(48px, 7vw, 96px);
