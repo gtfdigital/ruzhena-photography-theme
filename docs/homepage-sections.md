@@ -9,7 +9,7 @@ This document covers the full front-page implementation of the `ruzhena-photogra
 | Section | Anchor | Palette class | Key component |
 |---|---|---|---|
 | Recent Work | `#work` | `section--ink` | 6-image CSS Grid gallery with hover reveal captions |
-| About | `#about` | `section--cream` | Two-column layout: portrait frame + bio text, circular badge |
+| About | `#about` | `section--cream` | Two-column layout: portrait frame + bio text |
 | Pricing | `#pricing` | `section--ink` | 4 pricing cards + extras table + KiTa kindergarten price sheet |
 | Process | `#process` | `section--cream` | 6-step numbered list, desktop hover effects, mobile accordion |
 | FAQ | `#faq` | `section--ink` | Two-column sticky-head layout using native `<details>`/`<summary>` |
